@@ -1,0 +1,24 @@
+# Ignore local ComfyUI installation
+ComfyUI/
+
+# Ignore downloaded models and assets
+models/**/*
+!models/.gitkeep
+
+# Ignore temporary downloads
+downloads/
+
+# Ignore virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
